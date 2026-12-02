@@ -1,8 +1,8 @@
 ARG PG_MAJOR_VERSION=18
 
-FROM ghcr.io/astral-sh/uv:0.13.9@sha256:d3b601f0c7b118bc1753febf7c41cc80981df678445e0254284eecf84db79a7d AS uv
+FROM ghcr.io/astral-sh/uv:0.13.12@sha256:9a080616fc96583cc7014041433121eec66b0e00d255a25b4d9ba81397716fbb AS uv
 
-FROM kcov/kcov:latest-alpine@sha256:6e6f3f62461100d789ae5b91e0534b65ff1b88f47564ee8edc845096835cd99f AS kcov
+FROM kcov/kcov:latest-alpine@sha256:d3ab2b3998ae45dd5cadfef37ea16a3fc5edbbbf46c616a63e2932541bced605 AS kcov
 
 # Pin each supported major to a multi-platform manifest index. BuildKit selects
 # only the stage requested by PG_MAJOR_VERSION; Renovate updates the pins.
