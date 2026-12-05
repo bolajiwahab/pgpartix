@@ -3,7 +3,7 @@ name = "pgpartix"
 version = "0.16.2"
 requires-python = ">=3.12"
 dependencies = [
-    "check-jsonschema==0.39.0",
+    "check-jsonschema==0.40.0",
     "pgrubic==4.2.0",
 ]
 
