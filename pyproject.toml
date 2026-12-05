@@ -3,7 +3,7 @@ name = "pgpartix"
 version = "0.16.2"
 requires-python = ">=3.12"
 dependencies = [
-    "check-jsonschema==0.39.0",
+    "check-jsonschema==0.40.0",
     "pgrubic==4.2.0",
 ]
 
@@ -20,7 +20,7 @@ tooling = [
     "uv==0.13.10",
 ]
 docs = [
-    "zensical==0.1.3",
+    "zensical==0.1.4",
 ]
 release = [
     "commitizen==4.20.1",
