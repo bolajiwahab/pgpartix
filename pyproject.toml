@@ -20,7 +20,7 @@ tooling = [
     "uv==0.13.10",
 ]
 docs = [
-    "zensical==0.1.3",
+    "zensical==0.1.4",
 ]
 release = [
     "commitizen==4.20.1",
