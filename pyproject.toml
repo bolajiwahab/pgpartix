@@ -17,7 +17,7 @@ dev = [
     "zizmor==1.33.1",
 ]
 tooling = [
-    "uv==0.13.10",
+    "uv==0.13.12",
 ]
 docs = [
     "zensical==0.1.4",
