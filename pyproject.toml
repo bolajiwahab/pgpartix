@@ -17,10 +17,10 @@ dev = [
     "zizmor==1.33.1",
 ]
 tooling = [
-    "uv==0.13.10",
+    "uv==0.13.13",
 ]
 docs = [
-    "zensical==0.1.4",
+    "zensical==0.1.5",
 ]
 release = [
     "commitizen==4.20.1",
