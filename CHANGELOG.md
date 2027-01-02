@@ -1,3 +1,19 @@
+## 0.17.0 (2027-01-02)
+
+### Feat
+
+- add PostgreSQL 19 support and make it the default (#208)
+
+### Fix
+
+- **docker**: upgrade vulnerable Alpine runtime packages (#207)
+- **docker**: parameterize runtime UID and update Hadolint (#206)
+- **docker**: update runtime images (#201)
+- pinned apk versions break rebuilds (#205)
+- **deps**: update dependency check-jsonschema to v0.40.0 (#185)
+- **deps**: update dependency pgrubic to v4.2.0 (#173)
+- **docker**: update runtime images (#174)
+
 ## 0.16.2 (2026-11-21)
 
 ### Fix
