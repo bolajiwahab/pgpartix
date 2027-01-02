@@ -32,15 +32,15 @@ ENV PGDATA="/var/lib/pgpartix/data"
 # Install OS dependencies. runuser lets a container running as root start
 # PostgreSQL as PGP_OS_USER.
 RUN apk add --no-cache \
-        'bash' \
-        'ca-certificates' \
-        'coreutils' \
-        'findutils' \
-        'git' \
-        'github-cli' \
-        'python3' \
-        'runuser' \
-    && apk add --no-cache --virtual .download-deps 'wget' \
+        bash \
+        ca-certificates \
+        coreutils \
+        findutils \
+        git \
+        github-cli \
+        python3 \
+        runuser \
+    && apk add --no-cache --virtual .download-deps wget \
     # Install yq
     && yq_binary="yq_${TARGETOS}_${TARGETARCH}" \
     && wget --quiet "https://github.com/mikefarah/yq/releases/download/v${YQ_VERSION}/${yq_binary}" --output-document=/usr/bin/yq \
@@ -104,11 +104,11 @@ ARG BATS_SHA256=bb537b70b15b732f6d8827dd6578e3d8ce166636ce1f18ea9a074184fcce9177
 COPY --from=kcov /usr/local/bin/kcov* /usr/local/bin/
 
 RUN apk add --no-cache \
-        'libcurl' \
-        'libdw' \
-        'libstdc++' \
-        'zlib' \
-    && apk add --no-cache --virtual .download-deps 'wget' \
+        libcurl \
+        libdw \
+        libstdc++ \
+        zlib \
+    && apk add --no-cache --virtual .download-deps wget \
     && wget --quiet \
         "https://github.com/bats-core/bats-core/archive/refs/tags/v${BATS_VERSION}.tar.gz" \
         --output-document=/tmp/bats-core.tar.gz \
