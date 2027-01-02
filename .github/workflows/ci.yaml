@@ -73,6 +73,7 @@ jobs:
           - 16
           - 17
           - 18
+          - 19
     name: Run tests on PostgreSQL ${{ matrix.postgresql }}
     steps:
       - name: Checkout repository
