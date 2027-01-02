@@ -7,7 +7,7 @@ services:
       dockerfile: Dockerfile
       target: test
       args:
-        PG_MAJOR_VERSION: ${PG_MAJOR_VERSION:-18}
+        PG_MAJOR_VERSION: ${PG_MAJOR_VERSION:-19}
     environment:
       PGP_INIT_DIR: ${PGP_INIT_DIR:-tests/fixtures/initdir}
       PGP_USER: ${PGP_USER:-postgres}

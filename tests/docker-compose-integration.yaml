@@ -12,7 +12,7 @@ services:
     build:
       context: ..
       dockerfile: Dockerfile
-      target: postgres${PG_MAJOR_VERSION:-18}
+      target: postgres${PG_MAJOR_VERSION:-19}
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgres
@@ -31,7 +31,7 @@ services:
       dockerfile: Dockerfile
       target: runtime
       args:
-        PG_MAJOR_VERSION: ${PG_MAJOR_VERSION:-18}
+        PG_MAJOR_VERSION: ${PG_MAJOR_VERSION:-19}
     depends_on:
       postgres:
         condition: service_healthy

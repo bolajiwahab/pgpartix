@@ -1,6 +1,6 @@
 # Alpine removes old package versions, so pinned apk versions break rebuilds.
 # hadolint global ignore=DL3018
-ARG PG_MAJOR_VERSION=18
+ARG PG_MAJOR_VERSION=19
 
 FROM ghcr.io/astral-sh/uv:0.14.0@sha256:63f073253f2826c7776cfd6072c08003422c4ada0ed87c7edc734ad2358f2c7f AS uv
 
@@ -13,6 +13,7 @@ FROM postgres:15-alpine@sha256:9b8a3e9df409af98166c2faa940273f65a7a09fe4d5639c12
 FROM postgres:16-alpine@sha256:e7642ac3e515e24afb33f63eb6a21f3326e4c0ae6110129f5ef206ee48502c93 AS postgres16
 FROM postgres:17-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325 AS postgres17
 FROM postgres:18-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5 AS postgres18
+FROM postgres:19-alpine@sha256:6b82e2d3451fb17269ec8993e3aaad8e02f8d729c8c207a0a3cb83a3e938b6b8 AS postgres19
 
 # Select one of the digest-pinned stages above.
 # hadolint ignore=DL3006
