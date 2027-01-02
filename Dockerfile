@@ -31,7 +31,15 @@ ENV PGDATA="/var/lib/pgpartix/data"
 
 # Install OS dependencies. runuser lets a container running as root start
 # PostgreSQL as PGP_OS_USER.
-RUN apk add --no-cache \
+RUN apk upgrade --no-cache \
+        busybox \
+        busybox-binsh \
+        ssl_client \
+        krb5-libs \
+        libssl3 \
+        libcrypto3 \
+        libxml2 \
+    && apk add --no-cache \
         bash \
         ca-certificates \
         coreutils \
