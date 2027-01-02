@@ -73,8 +73,9 @@ ENV PATH="/opt/pgpartix/bin:${PATH}"
 
 # Run pgpartix and its disposable PostgreSQL cluster as an unprivileged user.
 ARG PGP_OS_USER=pgpuser
+ARG PGP_OS_UID=10001
 
-RUN adduser -D -u 10001 -h /src -s /bin/bash ${PGP_OS_USER} \
+RUN adduser -D -u "${PGP_OS_UID}" -h /src -s /bin/bash ${PGP_OS_USER} \
     && chown -R "${PGP_OS_USER}:${PGP_OS_USER}" /src \
     && mkdir -p /var/lib/pgpartix \
     && chown -R "${PGP_OS_USER}:${PGP_OS_USER}" /var/lib/pgpartix \
@@ -125,8 +126,8 @@ RUN apk add --no-cache \
 # Test changes should not invalidate the dependency-installation layer.
 COPY --chown=${PGP_OS_USER}:${PGP_OS_USER} tests tests
 
-USER ${PGP_OS_USER}
+USER ${PGP_OS_UID}
 
 FROM build AS runtime
 
-USER ${PGP_OS_USER}
+USER ${PGP_OS_UID}
